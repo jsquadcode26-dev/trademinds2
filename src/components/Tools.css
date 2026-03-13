@@ -1,0 +1,118 @@
+.tools {
+    padding: var(--section-padding);
+    position: relative;
+    overflow: hidden;
+}
+
+.tools-bg-glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(150px);
+    background: rgba(245, 158, 11, 0.06);
+    bottom: 10%;
+    left: -10%;
+}
+
+.tools-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.tools-header .section-subtitle {
+    margin: 0 auto;
+}
+
+.tools-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 48px;
+    padding: 32px;
+    background: var(--gradient-card);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+}
+
+.tools-intro p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.tool-card {
+    position: relative;
+    padding: 28px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.tool-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-accent);
+    transform: scaleX(0);
+    transition: transform var(--transition-normal);
+    transform-origin: left;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(245, 158, 11, 0.3);
+    box-shadow: 0 16px 48px rgba(245, 158, 11, 0.12);
+}
+
+.tool-card:hover::after {
+    transform: scaleX(1);
+}
+
+.tool-card .tool-icon {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+}
+
+.tool-card h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.tool-card p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.tools-cta {
+    text-align: center;
+    margin-top: 48px;
+    padding: 40px;
+    background: var(--gradient-card);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+}
+
+.tools-cta h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.tools-cta p {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+}

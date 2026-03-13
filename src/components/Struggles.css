@@ -1,0 +1,127 @@
+.struggles {
+    padding: var(--section-padding);
+    position: relative;
+    overflow: hidden;
+}
+
+.struggles-bg-glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(120px);
+    background: rgba(236, 72, 153, 0.08);
+    top: 50%;
+    left: -10%;
+    transform: translateY(-50%);
+}
+
+.struggles-header {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.struggles-header .section-subtitle {
+    margin: 0 auto;
+}
+
+.struggles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.struggles-column-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.struggles-column-title .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.pain-icon {
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.solution-icon {
+    background: rgba(34, 197, 94, 0.15);
+}
+
+.struggle-card {
+    padding: 20px 24px;
+    background: var(--bg-card);
+    border: 1px solid rgba(239, 68, 68, 0.1);
+    border-radius: var(--radius-md);
+    margin-bottom: 12px;
+    transition: all var(--transition-normal);
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.struggle-card:hover {
+    transform: translateX(8px);
+    border-color: rgba(239, 68, 68, 0.3);
+    background: var(--bg-card-hover);
+}
+
+.struggle-card .card-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.struggle-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.solution-card {
+    padding: 20px 24px;
+    background: var(--bg-card);
+    border: 1px solid rgba(34, 197, 94, 0.1);
+    border-radius: var(--radius-md);
+    margin-bottom: 12px;
+    transition: all var(--transition-normal);
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.solution-card:hover {
+    transform: translateX(8px);
+    border-color: rgba(34, 197, 94, 0.3);
+    background: var(--bg-card-hover);
+}
+
+.solution-card .card-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.solution-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .struggles-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
